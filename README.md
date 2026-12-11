@@ -2,6 +2,8 @@
 
 [Başlangıç rehberi (Türkçe)](README.tr.md)
 
+**Want to talk to Maylo?** Try the separate [Realtime voice preview](README.voice.md). The Starter below stays offline.
+
 **A touch-controlled robot face for the M5Stack CoreS3, adapted from a 3D-printed desktop robot.**
 
 ▶ **[Watch the original Maylo prototype](https://www.instagram.com/p/Dgq3Ph1IAJE/)** · The video shows the full robot. This repository contains the standalone face firmware.

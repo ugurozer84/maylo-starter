@@ -2,6 +2,8 @@
 
 [English README](README.md)
 
+**Maylo ile konuşmak ister misin?** Ayrı [Realtime sesli önizlemeye](README.voice.md#türkçe) göz at. Aşağıdaki Starter çevrimdışı kalır.
+
 **3D baskıyla yaptığım Maylo masaüstü robotunun, M5Stack CoreS3’te çalışan dokunmatik yüzü.**
 
 ▶ **[Orijinal Maylo’yu videoda izle](https://www.instagram.com/p/Dgq3Ph1IAJE/)** · Video tam prototipi gösteriyor. Bu depoda yalnızca bağımsız yüz yazılımı var.
